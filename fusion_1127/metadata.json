@@ -1,6 +1,6 @@
 {
 	"version": "2.0",
-	"name": "potree_pages",
+	"name": "potree_pages_wb",
 	"description": "",
 	"points": 63031050,
 	"projection": "",
@@ -70,9 +70,9 @@
 			"elementSize": 2,
 			"type": "uint16",
 			"min": [
-				500,
-				468,
-				469
+				522,
+				583,
+				355
 			],
 			"max": [
 				65535,
@@ -98,23 +98,23 @@
 		},
 		{
 			"file": "octree_001.zip",
-			"start": 94959669
+			"start": 94927839
 		},
 		{
 			"file": "octree_002.zip",
-			"start": 189956494
+			"start": 189866902
 		},
 		{
 			"file": "octree_003.zip",
-			"start": 284878190
+			"start": 284828238
 		},
 		{
 			"file": "octree_004.zip",
-			"start": 379795822
+			"start": 379393720
 		},
 		{
 			"file": "octree_005.zip",
-			"start": 474774373
+			"start": 474140223
 		}
 	],
 	"hierarchyFile": "hierarchy.zip"
